@@ -1,0 +1,34 @@
+{
+ "region": "경북 경주시 효현동",
+ "nameEn": "Shin Gyeongju University",
+ "added": "2026-12-11",
+ "rank": 331,
+ "total": 415,
+ "nearby": [
+  {
+   "code": "DGU-WISE",
+   "campus": "동국대학교 WISE캠퍼스",
+   "km": 4.5
+  },
+  {
+   "code": "UIDUK",
+   "campus": "위덕대학교",
+   "km": 23.0
+  },
+  {
+   "code": "POSTECH",
+   "campus": "포항공과대학교",
+   "km": 25.3
+  },
+  {
+   "code": "UNIST",
+   "campus": "울산과학기술원",
+   "km": 28.6
+  },
+  {
+   "code": "DAEGU",
+   "campus": "대구대학교 경산캠퍼스",
+   "km": 29.4
+  }
+ ]
+}
